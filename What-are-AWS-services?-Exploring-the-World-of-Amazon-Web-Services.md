@@ -2,41 +2,6 @@
 
 In today's rapidly evolving technological landscape, cloud computing has become an integral part of businesses across various industries. One of the most prominent players in the cloud computing realm is Amazon Web Services (AWS). AWS offers a wide range of services that enable organizations to harness the power of the cloud and unlock new possibilities for innovation, scalability, and cost-efficiency. In this comprehensive guide, we will delve into the world of AWS services, exploring their functionalities, use cases, and the benefits they bring to businesses.
 
-## Table of Contents
-
-1. What are AWS services?
-2. Amazon Elastic Compute Cloud (EC2)
-3. AWS Lambda
-4. Amazon Simple Storage Service (S3)
-5. AWS Relational Database Service (RDS)
-6. Amazon DynamoDB
-7. AWS Identity and Access Management (IAM)
-8. Amazon Simple Queue Service (SQS)
-9. AWS Elastic Beanstalk
-10. Amazon CloudFront
-11. AWS CloudFormation
-12. Amazon Simple Notification Service (SNS)
-13. AWS Elastic Load Balancing
-14. Amazon Route 53
-15. AWS CloudTrail
-16. Amazon Virtual Private Cloud (VPC)
-17. AWS Direct Connect
-18. Amazon Elastic Block Store (EBS)
-19. AWS Step Functions
-20. Amazon Simple Email Service (SES)
-21. AWS Glue
-22. Amazon ElastiCache
-23. AWS CodePipeline
-24. Amazon Kinesis
-25. AWS CloudWatch
-26. Frequently Asked Questions
-    - What is the pricing structure for AWS services?
-    - How can AWS services enhance scalability?
-    - Are AWS services secure?
-    - Can AWS services be integrated with existing on-premises systems?
-    - What support options are available for AWS services?
-    - How can businesses get started with AWS services?
-27. Conclusion
 
 ## What are AWS services?
 
